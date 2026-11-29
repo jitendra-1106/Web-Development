@@ -1,0 +1,27 @@
+// DOM (Document Object Model) represents the HTML document as a tree of objects.
+
+// The browser creates the DOM by parsing the HTML document.
+
+// JavaScript uses the DOM API to access, modify, add, and remove HTML elements dynamically.
+
+// DOM changes are reflected on the browser's live webpage without reloading the entire page.
+
+// The browser updates the rendered webpage according to the changes made to the DOM.
+
+// JavaScript can also dynamically change CSS properties and HTML content through the DOM.
+
+// DOM changes are not automatically saved in the original HTML or CSS files.
+
+// These changes exist in the browser's currently loaded document (in memory).
+
+// When the page reloads, the browser creates the DOM again using the original HTML and CSS files.
+
+// JavaScript executes again on page load, so DOM changes can be applied again if the same code runs.
+
+// To make design changes permanent in the source code, we need to update the corresponding HTML, CSS, or JavaScript files.
+
+// Browser DevTools can be used to inspect and experiment with HTML, CSS, and DOM changes, but these changes are not automatically saved in the original files.
+
+// localStorage and sessionStorage can store data in the browser so that saved information can be restored when needed.
+
+// Databases and servers can store data so that it can be retrieved even after the page is reloaded or opened again.
