@@ -1,0 +1,42 @@
+// Events are actions or activities that happen on a webpage, such as clicks, key presses, and mouse movements.
+
+// Events are used to make webpages interactive by executing JavaScript when a particular action occurs.
+
+// addEventListener() is used to listen for built-in or custom events on HTML elements.
+
+// Built-in events are already provided by the browser, such as click, dblclick, keydown, input, and submit.
+
+// We can also create our own custom events using CustomEvent() and trigger them using dispatchEvent().
+
+// We add events to make webpages interactive by allowing JavaScript to perform specific actions in response to user activities, such as clicks, key presses, mouse movements, and form submissions.
+
+// Event Handler is a function that handles an event by performing a specific action when the event occurs.
+
+// It decides what action should be performed after an event occurs.
+// Example: Click → Show an alert, Key press → Print the pressed key, Form submit → Validate form data.
+
+// The browser provides an event object to the event handler whenever an event occurs.
+
+// e is a parameter that receives the event object. It is not a special JavaScript keyword.
+
+// e contains information about the event, such as which event occurred, which element triggered it, and other event-related details.
+
+// If we do not write any parameter inside function(), the event handler can still execute, but we cannot directly access the event object through a parameter.
+
+// If we write a parameter such as e inside function(e), the browser provides the event object to that parameter, allowing us to access its information.
+
+// The event object is provided by the browser whether we use a parameter or not. The parameter simply allows us to receive and access it.
+
+// e is optional. We only use it when we need additional information about the event.
+
+// We can use any valid parameter name, such as e, event, or evt, to receive the event object.
+
+// console.log(e) displays the complete event object in the console.
+
+// e.type gives the name of the event that occurred, such as "click" or "keydown".
+
+// e.target tells us which element triggered the event.
+
+// e.type and e.target are properties of the event object, not methods.
+
+// e is like a packet of information about the event, containing details such as which event occurred, which element triggered it, and other event-related information.
