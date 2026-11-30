@@ -1,0 +1,103 @@
+
+// PROMISES IN JAVASCRIPT
+
+// A Promise is a JavaScript object that represents the eventual
+// completion (success) or failure of an asynchronous operation.
+
+// WHY PROMISES?
+// Callbacks are used to handle operations that complete later.
+// When multiple asynchronous operations depend on each other,
+// deeply nested callbacks can create Callback Hell.
+// Promises help organize asynchronous code using .then() and .catch()
+// instead of deeply nested callbacks.
+
+
+// THREE STATES OF A PROMISE:
+
+// 1. Pending   - The operation is still in progress.
+// 2. Fulfilled - The operation completed successfully.
+// 3. Rejected  - The operation failed.
+
+// A Promise starts in the pending state and can settle only once,
+// either as fulfilled or rejected.
+// Once settled, its state cannot change.
+
+
+// CREATING A PROMISE:
+
+// new Promise() creates a Promise object.
+// Its executor function runs immediately when the Promise is created.
+// JavaScript automatically provides two functions to the executor:
+// resolve - Used to mark the Promise as fulfilled.
+// reject  - Used to mark the Promise as rejected.
+
+// resolve(value) sends the successful result to the .then() handler.
+// reject(error) sends the failure reason to the .catch() handler.
+
+// Calling resolve() or reject() does not automatically check
+// whether an operation succeeded or failed.
+// We decide which one to call based on the operation's actual result
+// or a condition using if-else.
+
+
+// HANDLING A PROMISE:
+
+// .then() handles the fulfilled result of a Promise.
+// Its callback receives the value passed to resolve().
+
+// .catch() handles the rejected result or an error.
+// Its callback receives the rejection reason passed to reject().
+
+// .finally() executes after the Promise is settled,
+// regardless of whether it was fulfilled or rejected.
+// It is commonly used for cleanup tasks, such as hiding a loader.
+
+// .then() and .catch() do not execute immediately when registered.
+// Their callbacks run as microtasks after the current synchronous code.
+
+
+// IMPORTANT PROMISE RULE:
+
+// A Promise can be settled only once.
+// The first call to resolve() or reject() determines its final state.
+// Any later calls to resolve() or reject() have no effect.
+
+// Example:
+// resolve("Success");
+// reject("Failed");
+// Only "Success" is considered because resolve() was called first.
+
+
+// PROMISE CHAINING:
+
+// .then() returns a new Promise.
+// The value returned from one .then() is passed to the next .then().
+// This allows multiple asynchronous operations to be chained together
+// in a readable sequence.
+
+
+// CALLBACK VS PROMISE:
+
+// A callback is a function passed as an argument to another function
+// so that it can be executed when required.
+
+// A Promise is an object that represents the eventual result
+// of an asynchronous operation.
+
+// Promises can also use callbacks inside .then(), .catch() and .finally().
+
+//-------------------------------------------------------------------------------->
+// Promise is a built-in JavaScript class used to create Promise objects.
+// new is a keyword used to create a new object from a class.
+// promise is a variable that stores the Promise object.
+// Executor Function is the function passed inside the Promise constructor.
+// It executes immediately when the Promise is created.
+// resolve is a function provided by JavaScript.
+// It changes the Promise state to fulfilled and passes the value to .then().
+// reject is a function provided by JavaScript.
+// It changes the Promise state to rejected and passes the reason to .catch().
+// setTimeout is a built-in function that executes a callback after a specified delay.
+// then() is a Promise method that handles successful (fulfilled) results.
+// catch() is a Promise method that handles errors (rejected results).
+// result is a normal parameter that receives the value passed by resolve().
+// error is a normal parameter that receives the reason passed by reject().
